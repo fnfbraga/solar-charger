@@ -1,0 +1,19 @@
+services:
+  wallbox-controller:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wallbox-controller
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:8080"
+    volumes:
+      - ./data:/app/data
+      # Sync timezone with host for accurate weather and solar scheduling
+      - /etc/localtime:/etc/localtime:ro
+    env_file:
+      - .env
+    environment:
+      - DATA_DIR=/app/data
+      # Optional: set timezone directly if host mounting is not supported
+      # - TZ=Europe/Zurich

@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+
+# Go binaries and build files
+/wallbox-controller/wallbox-controller
+/wallbox-controller/wallbox-controller.tar
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Secrets and credentials
+/wallbox-controller/.env
+/wallbox-controller/solarweb_cookies.json
+/wallbox-controller/telegram_config.json
+
+# Runtime data & logs
+/wallbox-controller/history.json
+/wallbox-controller/logs/
+
+# IDE / local configs
+.idea/
+.vscode/
+*.local

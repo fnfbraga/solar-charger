@@ -1,0 +1,14 @@
+.git
+.github
+.env
+logs/
+solarweb_cookies.json
+telegram_config.json
+wallbox-controller
+test_card_swipe.py
+test_start_stop.py
+Dockerfile
+docker-compose.yml
+docker-compose.yaml
+.dockerignore
+*.log
